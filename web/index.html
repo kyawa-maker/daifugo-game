@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="大富豪 カードゲーム — オンライン対戦対応">
+
+  <!-- ── Viewport (critical for mobile browsers) ── -->
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0,
+                 user-scalable=no, viewport-fit=cover">
+
+  <!-- ── iOS / PWA ── -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="大富豪">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#08080F">
+
+  <!-- ── Touch / interaction ── -->
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- Icons -->
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <title>大富豪</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    /* Fill the entire viewport — no white edges on mobile */
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #08080F;
+      overflow: hidden;
+      /* Disable iOS rubber-band scroll */
+      overscroll-behavior: none;
+    }
+    /* Flutter canvas fills the viewport */
+    flt-glass-pane, flt-scene-host, canvas {
+      width: 100% !important;
+      height: 100% !important;
+    }
+    /* Hide loading flash */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: #08080F;
+      z-index: -1;
+    }
+  </style>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
